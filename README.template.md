@@ -6,10 +6,10 @@ A placeholder command line tool.
 
 ```bash
 # With cargo:
-cargo install --git https://github.com/eljpsm/renameme
+cargo install --locked --git https://github.com/eljpsm/renameme
 
 # With nix:
-nix run github:eljpsm/renameme
+nix profile add github:eljpsm/renameme
 
 # Or from a checkout:
 make install
